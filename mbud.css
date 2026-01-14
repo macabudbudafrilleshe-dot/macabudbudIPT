@@ -1,0 +1,22 @@
+h1 {
+  color: aqua;
+  text-align: center;
+}
+
+.lorem {
+  color: brown;
+  text-align: center;
+}
+
+.delete {
+  font-size: xx-large;
+  font-weight: 900;
+  font-style: inherit;
+  color: blue;
+  text-align: center;
+}
+
+.buttoncontainer {
+  display: flex;
+  justify-content: center;
+}
